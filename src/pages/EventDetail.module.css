@@ -1,0 +1,87 @@
+.page {
+  min-height: 100vh;
+}
+
+.content {
+  padding: 0 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-style: italic;
+  color: var(--color-primary);
+  margin-bottom: 24px;
+}
+
+.intro {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--color-text-muted);
+  margin-bottom: 16px;
+}
+
+.eventName {
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.datetime {
+  font-size: 14px;
+  color: var(--color-secondary);
+  margin-bottom: 4px;
+}
+
+.venue {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-bottom: 32px;
+}
+
+.priceBox {
+  background: rgba(83, 216, 176, 0.1);
+  border: 2px solid var(--color-secondary);
+  border-radius: 12px;
+  padding: 20px 40px;
+  margin-bottom: 24px;
+}
+
+.totalPrice {
+  font-size: 32px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--color-text);
+}
+
+.quantityWrap {
+  margin-bottom: 32px;
+}
+
+.addBtn {
+  width: 100%;
+  max-width: 320px;
+  padding: 16px;
+  background: var(--color-secondary);
+  color: var(--color-bg);
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 12px;
+  transition: background 0.2s;
+}
+
+.addBtn:hover {
+  background: #45c9a0;
+}
+
+.status {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--color-text-muted);
+}

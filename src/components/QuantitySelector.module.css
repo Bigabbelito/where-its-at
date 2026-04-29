@@ -1,0 +1,39 @@
+.selector {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 2px solid var(--color-secondary);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.btn {
+  background: transparent;
+  color: var(--color-secondary);
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background: rgba(83, 216, 176, 0.15);
+}
+
+.btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.value {
+  min-width: 44px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+  border-left: 2px solid var(--color-secondary);
+  border-right: 2px solid var(--color-secondary);
+  padding: 8px 0;
+}

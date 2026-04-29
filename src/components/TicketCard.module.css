@@ -1,0 +1,109 @@
+.ticket {
+  perspective: 800px;
+}
+
+.ticketInner {
+  background: #ffffff;
+  color: #1a1a2e;
+  border-radius: 12px;
+  padding: 24px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ticketInner::before,
+.ticketInner::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: var(--color-bg);
+  border-radius: 50%;
+  bottom: 90px;
+}
+
+.ticketInner::before {
+  left: -10px;
+}
+
+.ticketInner::after {
+  right: -10px;
+}
+
+.header {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed #ddd;
+}
+
+.eventName {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--color-primary);
+}
+
+.label {
+  font-size: 10px;
+  font-weight: 600;
+  color: #888;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.row {
+  margin-bottom: 16px;
+}
+
+.timeRow {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.timeBlock {
+  flex: 1;
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.timeValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.barcodeSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px dashed #ddd;
+  margin-top: 8px;
+}
+
+.barcode {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+
+.bar {
+  background: #1a1a2e;
+}
+
+.ticketId {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #666;
+}
